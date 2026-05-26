@@ -1,0 +1,16 @@
+# Ignorar la carpeta de documentos (Word y PDF) y su contenido
+docs/
+*.pdf
+*.docx
+~$*.docx
+
+# Ignorar binarios y ejecutables
+*.exe
+*.o
+*.out
+
+# Ignorar archivos del IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
